@@ -1,5 +1,5 @@
 Welcome to the Taller-N2 wiki!
-En este documento voy a describir paso a paso cada uno de los procesos que se deben instalar mi espacio de git hub y git 
+En este documento voy a describir paso a paso cada uno de los procesos que se deben instalar en mi espacio de git hub y git 
 1. Creación del usuario de git hub
 ![image](https://github.com/user-attachments/assets/ff392f8b-e2ee-4691-8d49-680c0f3c1687)
 2. Instalación del Jdk
